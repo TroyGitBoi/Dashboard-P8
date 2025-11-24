@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Інформаційна панель</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="dashboard">
+    <section class="profile">
+      <div class="profile-header">
+        <img src="./assets/images/avatar_male.png" alt="Avatar" class="avatar" />
+        <div class="profile-text">
+          <p>Report for</p>
+          <h1>Name<br />Surname</h1>
+        </div>
+      </div>
+      <div class="period-select">
+        <button class="period-btn active" data-period="daily">Daily</button>
+        <button class="period-btn" data-period="weekly">Weekly</button>
+      </div>
+    </section>
+    <section class="cards" id="cards-container"></section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
